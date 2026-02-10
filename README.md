@@ -146,5 +146,3 @@ This repository documents comprehensive experience across the **Google Cloud Pla
 This repository highlights deep expertise across **GCP compute, networking, data platforms, DevOps, security, and AI/ML**, supporting enterprise-scale cloud-native and hybrid workloads with robust automation, observability, and governance.
 
 ---
-
-*This README can be reused for GitHub profiles, professional portfolios, cloud architecture documentation, or resumes.*
