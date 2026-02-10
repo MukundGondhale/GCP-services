@@ -1,4 +1,3 @@
-# GCP-services
 # Google Cloud Platform (GCP) Experience & Services Overview
 
 This repository documents comprehensive experience across the **Google Cloud Platform (GCP)** ecosystem, covering infrastructure, application platforms, data & analytics, DevOps, security, and AI/ML services. The experience reflects enterprise-grade GCP architectures, migrations, and operations with a strong focus on scalability, reliability, automation, and cost efficiency.
